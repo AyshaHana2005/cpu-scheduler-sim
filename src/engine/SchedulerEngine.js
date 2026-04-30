@@ -1,4 +1,16 @@
 /**
+ * SchedulerEngine.js
+ *
+ * Core scheduling module for CPU Scheduler Simulator.
+ *
+ * Supported Algorithms:
+ * - FCFS (First Come First Serve): Processes execute in arrival order.
+ * - SJF (Shortest Job First): Picks process with smallest burst time.
+ * - Round Robin (RR): Each process gets a fixed time quantum.
+ * - Priority Scheduling: Highest priority process executes first.
+ *
+ * @module SchedulerEngine
+ *//**
  * SchedulerEngine - Professional System Simulation Logic
  * Responsibilities: Task scheduling, DVFS scaling, Thermal modeling, Power accounting.
  */
