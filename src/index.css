@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cyber-darker text-white font-sans overflow-x-hidden;
+    background-image: 
+      radial-gradient(circle at 15% 50%, rgba(0, 240, 255, 0.03) 0%, transparent 50%),
+      radial-gradient(circle at 85% 30%, rgba(176, 38, 255, 0.03) 0%, transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-cyber-dark/60 backdrop-blur-md border border-white/10 rounded-xl shadow-[0_4px_30px_rgba(0,0,0,0.5)];
+  }
+  
+  .glass-panel-neon-blue {
+    @apply glass-panel border-cyber-neonBlue/30 shadow-[0_0_15px_rgba(0,240,255,0.1)];
+  }
+  
+  .glass-panel-neon-purple {
+    @apply glass-panel border-cyber-neonPurple/30 shadow-[0_0_15px_rgba(176,38,255,0.1)];
+  }
+
+  .neon-text-blue {
+    @apply text-cyber-neonBlue;
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+  }
+
+  .neon-text-purple {
+    @apply text-cyber-neonPurple;
+    text-shadow: 0 0 10px rgba(176, 38, 255, 0.5);
+  }
+  
+  .neon-text-red {
+    @apply text-cyber-neonPink;
+    text-shadow: 0 0 10px rgba(255, 0, 60, 0.5);
+  }
+}
+
+/* Custom Scrollbar for a more integrated feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-cyber-darker;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-cyber-gray rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-cyber-lightGray;
+}
