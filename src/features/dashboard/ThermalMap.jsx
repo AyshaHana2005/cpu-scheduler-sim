@@ -1,3 +1,18 @@
+/**
+ * ThermalMap.jsx
+ *
+ * Real-time CPU Thermal Map Visualization.
+ *
+ * Features:
+ * - Displays CPU core temperature as a color-coded heatmap
+ * - Green: Normal temperature (below 70°C)
+ * - Yellow: Warm temperature (70°C - 85°C)
+ * - Red: Critical temperature (above 85°C)
+ * - Updates live during simulation to reflect thermal changes
+ * - Helps visualize impact of DVFS throttling on CPU heat
+ *
+ * @component ThermalMap
+ */
 import React from 'react';
 import { useSimulationStore } from '../../store/useSimulationStore';
 import { GlassCard } from '../../components/ui/GlassCard';

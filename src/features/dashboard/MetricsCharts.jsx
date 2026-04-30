@@ -1,3 +1,20 @@
+/**
+ * MetricsCharts.jsx
+ *
+ * Performance Metrics Visualization for CPU Scheduler Simulator.
+ *
+ * Displays:
+ * - Average Waiting Time: Time a process spends waiting in the ready queue
+ * - Average Turnaround Time: Total time from arrival to completion
+ * - CPU Utilization (%): Percentage of time CPU is actively executing
+ * - Throughput: Number of processes completed per unit time
+ *
+ * Chart Types Used:
+ * - Bar Chart: For comparing metrics across algorithms
+ * - Line Chart: For showing performance trends over time
+ *
+ * @component MetricsCharts
+ */
 import React from 'react';
 import { useSimulationStore } from '../../store/useSimulationStore';
 import { GlassCard } from '../../components/ui/GlassCard';
