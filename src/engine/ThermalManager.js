@@ -1,3 +1,21 @@
+/**
+ * ThermalManager.js
+ *
+ * Monitors and manages CPU temperature during simulation.
+ *
+ * Responsibilities:
+ * - Track real-time CPU temperature based on workload
+ * - Trigger thermal throttling when temperature exceeds safe threshold
+ * - Communicate with DVFSModule to reduce frequency under high heat
+ * - Prevent CPU overheating during intensive scheduling simulations
+ *
+ * Thermal Zones:
+ * - Normal  (< 70°C): Full performance
+ * - Warm    (70–85°C): Slight throttling
+ * - Critical(> 85°C): Aggressive frequency reduction
+ *
+ * @module ThermalManager
+ */
 export class ThermalManager {
   constructor(ambientTemp = 30) {
     this.ambientTemp = ambientTemp;
