@@ -1,3 +1,21 @@
+/**
+ * GanttChart.jsx
+ *
+ * Visual Gantt Chart component for CPU Scheduler Simulator.
+ *
+ * Features:
+ * - Displays process execution timeline on a horizontal bar chart
+ * - Each process is color-coded for easy identification
+ * - Shows start time, end time, and burst duration per process
+ * - Updates in real-time as the scheduler simulation runs
+ * - Supports all scheduling algorithms: FCFS, SJF, RR, Priority
+ *
+ * Color Mapping:
+ * - Each process (P1, P2, P3...) gets a unique color automatically
+ * - Idle CPU time is shown in grey
+ *
+ * @component GanttChart
+ */
 import React from 'react';
 import { useSimulationStore } from '../../store/useSimulationStore';
 import { GlassCard } from '../../components/ui/GlassCard';
