@@ -1,3 +1,21 @@
+/**
+ * ControlPanel.jsx
+ *
+ * Main Control Panel for CPU Scheduler Simulator.
+ *
+ * Features:
+ * - Add/Remove processes with custom configuration
+ * - Set process parameters:
+ *    • Arrival Time: When the process enters the ready queue
+ *    • Burst Time: Total CPU time required by the process
+ *    • Priority: Used in Priority Scheduling algorithm
+ * - Select scheduling algorithm (FCFS, SJF, Round Robin, Priority)
+ * - Configure Round Robin time quantum
+ * - Start, Pause, and Reset simulation controls
+ * - Input validation to prevent invalid process configurations
+ *
+ * @component ControlPanel
+ */
 import React, { useState } from 'react';
 import { useSimulationStore } from '../../store/useSimulationStore';
 import { GlassCard } from '../../components/ui/GlassCard';
