@@ -1,16 +1,67 @@
-# React + Vite
+# 🖥️ CPU Scheduler Simulator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time CPU scheduling algorithm simulator with thermal management and DVFS support.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** https://cpu-scheduler-sim-iota.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📌 Project Overview
+This project simulates how an operating system schedules CPU processes using
+various scheduling algorithms. It also models real-world CPU behavior like
+thermal throttling and Dynamic Voltage & Frequency Scaling (DVFS).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧩 Modules
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Module | Description |
+|--------|-------------|
+| Scheduler Engine | Core algorithm logic (FCFS, SJF, RR, Priority) |
+| Thermal & DVFS | Simulates CPU heat and frequency throttling |
+| Dashboard UI | Gantt chart, metrics, system log, thermal map |
+
+---
+
+## ⚙️ Tech Stack
+
+| Category | Tools |
+|----------|-------|
+| Frontend | React 19, Vite |
+| State Management | Zustand |
+| Data Visualization | Recharts |
+| Animations | Framer Motion |
+| Styling | Tailwind CSS |
+| Version Control | GitHub |
+| Deployment | Vercel |
+
+---
+
+## 🚀 Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## 📁 Project Structure
+src/
+├── engine/          # SchedulerEngine, ThermalManager, DVFSModule
+├── features/        # Gantt, Metrics, SystemLog, ThermalMap, ControlPanel
+├── components/ui/   # Reusable UI components (Badge, GlassCard, NeonButton)
+├── pages/           # Dashboard and Documentation pages
+└── store/           # Zustand simulation store
+---
+
+## 🧠 Supported Algorithms
+
+- **FCFS** — First Come First Serve
+- **SJF** — Shortest Job First
+- **Round Robin** — Fixed time quantum rotation
+- **Priority Scheduling** — Highest priority executes first
+
+---
+
+## 👨‍💻 CA2 — CSE-316 | CPU Scheduler Simulator Project
