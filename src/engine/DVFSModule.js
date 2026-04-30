@@ -1,3 +1,20 @@
+/**
+ * DVFSModule.js
+ *
+ * Dynamic Voltage and Frequency Scaling (DVFS) Module.
+ *
+ * Responsibilities:
+ * - Dynamically adjust CPU frequency based on thermal feedback
+ * - Scale voltage alongside frequency to save power
+ * - Ensure system stability while maximizing performance
+ *
+ * Frequency Levels:
+ * - HIGH   (3.6 GHz): Normal operation
+ * - MEDIUM (2.4 GHz): Moderate throttling
+ * - LOW    (1.2 GHz): Critical thermal protection
+ *
+ * @module DVFSModule
+ */
 export class DVFSModule {
   constructor(frequencies) {
     this.frequencies = frequencies;
